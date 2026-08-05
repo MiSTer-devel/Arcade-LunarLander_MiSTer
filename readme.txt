@@ -1,3 +1,7 @@
+
+This has been superseded by a new version of Asteroids.
+
+
 This is a Model of LunarLander hardware adapted from Asteroids by James Sweet.
 
 -- Keyboard players inputs :
